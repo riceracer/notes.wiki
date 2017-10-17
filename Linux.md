@@ -16,3 +16,8 @@ Run hdparm to time cached reads and buffered reads. Cached reads will be much fa
 
     sudo hdparm -tT /dev/sda
 
+(Laptop) check APM (Advanced Power Management) features - see man page for hdparm, but it can be used to prevent the drive from spinning down on a power save mode.
+
+    sudo hdparm -B /dev/sda
+
+
