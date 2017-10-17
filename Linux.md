@@ -12,3 +12,7 @@ Run this loop to see which process has a 'D' interupt - blocked waiting for IO:
 
     while true; do date; ps auxf | awk '{if($8=="D") print $0;}'; sleep 1; done
 
+Run hdparm to time cached reads and buffered reads. Cached reads will be much faster.
+
+    sudo hdparm -tT /dev/sda
+
