@@ -20,4 +20,11 @@ Run hdparm to time cached reads and buffered reads. Cached reads will be much fa
 
     sudo hdparm -B /dev/sda
 
+Use smartctl to print information about the device:
+
+     sudo smartctl -a /dev/sda
+
+Run tests in smartctl
+
+    sudo smartctl -t short /dev/sda
 
