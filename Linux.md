@@ -28,3 +28,8 @@ Run tests in smartctl
 
     sudo smartctl -t short /dev/sda
 
+# Networking
+
+## Show ports in use
+
+    sudo lsof -i
