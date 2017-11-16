@@ -39,6 +39,7 @@ Run tests in smartctl
 ## Fix bad packages
 
 If 
+
     sudo apt-get install -f
 
 is failing due to broken dependencies and I cannot uninstall the packages using those dependencies through apt, then use dpkg to remove them:
