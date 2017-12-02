@@ -11,3 +11,33 @@
 in .bash_profile:
 
     export JAVA_HOME=$(/usr/libexec/java_home)
+
+# Instal Gdal 2.x
+
+From: https://www.karambelkar.info/2016/10/gdal-2-on-mac-with-homebrew/
+
+Unlink gdal 1.x
+
+    brew unlink gdal
+
+Tap into osgeo4mac
+
+    brew tap osgeo/osgeo4mac && brew tap --repair
+
+Install gdal 2.x
+
+    brew install jasper netcdf # gdal dependencies
+    brew install gdal2 --with-armadillo --with-complete --with-libkml --with-unsupported
+
+Link gdal 2.x
+
+    brew link --force gdal2
+
+Verify
+
+    gdal-config --version
+    #2.1.1
+    gdal-config --libs
+    #-L/usr/local/Cellar/gdal2/2.1.1/lib -lgdal
+    gdal-config --cflags
+    #-I/usr/local/Cellar/gdal2/2.1.1/include
