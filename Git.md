@@ -32,3 +32,19 @@ Then write that and on the next prompt update the commit message (pick and updat
 If branch was already pushed to the remote:
 
     git push -f
+
+# Cherry pick
+
+* run ```git pull``` on both the source branch and target branch of the cherry pick action.
+
+```
+git checkout <SOURCE_BRANCH>
+git pull
+git checkout <TARGET_BRANCH>
+git pull
+git cherry-pick <DESIRED_COMMIT_SHA>
+
+# Assuming there are no merge conflicts to resolve:
+git status
+git push
+```
