@@ -48,3 +48,11 @@ git cherry-pick <DESIRED_COMMIT_SHA>
 git status
 git push
 ```
+
+# Clone private repo
+
+```
+git clone https://username@github.com/orgname/reponame.git
+```
+
+Where username is the github user with access to the repo.
