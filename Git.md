@@ -56,3 +56,10 @@ git clone https://username@github.com/orgname/reponame.git
 ```
 
 Where username is the github user with access to the repo.
+
+# Drop local repo changes and reset to remote state
+
+```
+git fetch origin
+git reset --hard origin/master
+```
