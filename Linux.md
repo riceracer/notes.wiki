@@ -34,6 +34,12 @@ Run tests in smartctl
 
     sudo lsof -i
 
+## netstat
+
+    sudo netstat -p
+
+* -p - show process id/name for each connection
+
 # Ubuntu / apt package issues
 
 ## Fix bad packages
