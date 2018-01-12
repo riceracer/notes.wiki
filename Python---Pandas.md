@@ -36,3 +36,27 @@ exclude.plot.scatter(x='lon', y='lat', s=1, title='Combined plot', color='r', ax
 # if running a script use input() to block until exit
 input("Press Enter to exit...")
 ```
+
+# Read CSV file into pandas
+
+```
+# If the CSV file has headers we don't have to name the fields like this
+df = pd.read_csv('intput.csv', header=None, names=['field1, 'field2', 'field3'])
+```
+
+# Output to CSV
+
+```
+# Index=false to avoid including the numeric row ids in the output csv
+df.to_csv(output_filename, header=False, index=False)
+```
+
+# Copy columns to new data frame
+
+```
+# basically = put the collection of columns/Series in a dict
+output = pd.DataFrame(data={'lat': round(100 * df['lat']),
+                            'lon': round(100 * df['lon']),
+                            'size': df['value']},
+                      dtype=int)
+```
