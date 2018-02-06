@@ -1,5 +1,19 @@
-# gdalinfo to dump geotiff information
+## gdalinfo to dump geotiff information
 
 This command dumps all the geographic information in the file (bounding box, channels, etc)
 
     gdalinfo myfile.tif
+
+## gdal_translate
+
+Change image from geotiff to png:
+
+    gdal_translate input.tif output.png -of png
+
+## Other gdal tools:
+
+* gdal_translate
+* gdaladdo
+* gdalwarp
+* gdal_merge.py
+* gdaltindex
