@@ -1,0 +1,5 @@
+# GDALINFO to dump geotiff information
+
+This command dumps all the geographic information in the file (bounding box, channels, etc)
+
+    gdalinfo myfile.tif
