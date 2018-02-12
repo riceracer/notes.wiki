@@ -1,4 +1,4 @@
-# Get Vincenty distance between points
+## Get Vincenty distance between points
 
 Coordinate order is latitude, longitude
 ```
