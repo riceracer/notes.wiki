@@ -56,3 +56,16 @@ After that you may be able to then use the package manager and re-install depend
 
     sudo apt-get update
     sudo apt-get install -f
+
+# Bash
+
+## Shell prompt
+
+in .bashrc or whatever:
+
+```if [ "$color_prompt" = yes ]; then
+    PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
+else
+    PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w\$ '
+fi
+```
