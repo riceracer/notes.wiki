@@ -14,6 +14,9 @@
 
     show create table <table_name>;
 
+# Group by date of a datetime field
+
+    select date(date_field), count(1) from my_table group by date(date_field);
 
 
 
