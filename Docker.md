@@ -13,3 +13,6 @@ docker-compose -f compose-build.yml run container_name bash
 # generic
 docker-compose -f compose-build.yml run CONTAINER_NAME COMMAND
 ```
+
+* https://docs.docker.com/compose/reference/run/
+
