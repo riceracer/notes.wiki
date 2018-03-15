@@ -20,3 +20,11 @@ JOIN information_schema.constraint_column_usage AS ccu
 ON ccu.constraint_name = tc.constraint_name
 WHERE constraint_type = 'FOREIGN KEY' AND ccu.table_name='target_table';
 ```
+
+## Regexp_matches to get matching pattern from a field
+
+```
+select (regexp_matches('foo:baz:bar:car', 'foo:([^:]+):.*'))[1] as thing2;
+```
+
+* returns "baz"
