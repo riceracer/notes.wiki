@@ -28,3 +28,11 @@ select (regexp_matches('foo:baz:bar:car', 'foo:([^:]+):.*'))[1] as thing2;
 ```
 
 * returns "baz"
+
+## Select output as CSV format (unsafe - not escaped correctly)
+
+```
+\f ','
+\a
+SELECT 1 as foo, 2 as bar, 3 as baz;
+```
