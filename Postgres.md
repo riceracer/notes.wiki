@@ -50,8 +50,6 @@ SELECT * FROM bar
 ## Geometry: collect many geometric fields into a group by query
 
 ```
-COPY (
-
 SELECT 
   name
   ,ST_AsText(ST_Collect(geometry_field)) as collected
