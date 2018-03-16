@@ -36,3 +36,25 @@ select (regexp_matches('foo:baz:bar:car', 'foo:([^:]+):.*'))[1] as thing2;
 \a
 SELECT 1 as foo, 2 as bar, 3 as baz;
 ```
+
+## Write query to CSV output, properly escaped, with header
+
+```
+COPY (
+
+SELECT * FROM bar
+
+) To '/tmp/output.csv' With CSV HEADER;
+```
+
+## Geometry: collect many geometric fields into a group by query
+
+```
+COPY (
+
+SELECT 
+  name
+  ,ST_AsText(ST_Collect(geometry_field)) as collected
+FROM foo
+GROUP BY 1;
+```
