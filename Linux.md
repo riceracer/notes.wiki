@@ -40,6 +40,10 @@ Run tests in smartctl
 
 * -p - show process id/name for each connection
 
+## Dig to find ip address for hostname
+
+    dig +short www.google.com
+
 # Ubuntu / apt package issues
 
 ## Fix bad packages
