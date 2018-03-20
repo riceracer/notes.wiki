@@ -105,3 +105,7 @@ if [ -x /usr/bin/dircolors ]; then
 fi
 
 ```
+
+## Epoch timestamp to human date
+
+    date -d @1499568328
