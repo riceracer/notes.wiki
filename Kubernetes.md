@@ -5,3 +5,7 @@
 # Copy file from remote pod to local context
 
     kubectl cp <PODNAME>:tmp/output.csv output.csv
+
+# Scale stateful set
+
+    kubectl scale sts SETNAME --replicas=0
