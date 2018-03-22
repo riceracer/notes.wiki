@@ -110,6 +110,18 @@ fi
 
     date -d @1499568328
 
-## Grep - count all instances (multiple per line)
+# Grep
+
+## Count all instances (multiple per line)
 
     grep -o string filename
+
+## Count instances per line, sort by counts
+
+single file:
+
+    grep -on searchterm file | cut -d: -f1 | uniq -c | sort -n
+
+many files:
+
+    grep -on searchterm files* | cut -d: -f1,2 | uniq -c | sort -n
