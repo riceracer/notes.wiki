@@ -109,3 +109,7 @@ fi
 ## Epoch timestamp to human date
 
     date -d @1499568328
+
+## Grep - count all instances (multiple per line)
+
+    grep -o string filename
