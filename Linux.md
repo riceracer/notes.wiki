@@ -125,3 +125,9 @@ single file:
 many files:
 
     grep -on searchterm files* | cut -d: -f1,2 | uniq -c | sort -n
+
+# Rename file
+
+Rename a group of files via a regex, e.g. to remove a common prefix:
+
+    rename 's/someprefixtoremove//' *.csv
