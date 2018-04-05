@@ -131,3 +131,23 @@ many files:
 Rename a group of files via a regex, e.g. to remove a common prefix:
 
     rename 's/someprefixtoremove//' *.csv
+
+# Sysdig
+
+Capture and analyze kernel events - can be used to make pretty spectograms to plot performance issues.
+
+Capture events:
+
+```
+cd tmp
+sudo sysdig -w trace.scap
+```
+
+Spectrogram!
+
+    sudo sysdig -r trace.scap -c spectrogram evt.type=writev
+    sudo sysdig -r trace.scap -c spectrogram evt.type=write
+    sudo sysdig -r trace.scap -c spectrogram evt.type=lstat
+
+Many, many more examples here:
+* https://github.com/draios/sysdig/wiki/sysdig-examples
