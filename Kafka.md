@@ -25,4 +25,4 @@ export ZOOKEEPER_SERVER=zookeeper:2181
 
 Shows in sync replicas and status
 
-    $KAFKA_HOME/bin/kafka-topics.sh --zookeeper=$ZOOKEEPER_SERVER --topic track-generator-track-group-changelog --describe
+    $KAFKA_HOME/bin/kafka-topics.sh --zookeeper=$ZOOKEEPER_SERVER --topic my-topic-name --describe
