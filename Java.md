@@ -17,3 +17,7 @@
 or
 
     mvn install -Dmaven.test.skip=true
+
+## Execute class in maven
+
+    mvn compile exec:java -Dexec.mainClass=com.foo.bar.MyMainClass -Dexec.args="arg1 arg2"
