@@ -4,6 +4,20 @@ This command dumps all the geographic information in the file (bounding box, cha
 
     gdalinfo myfile.tif
 
+## Select subset of geotiff preserving geo information
+
+```
+# Get the dimensions of the tiff from metadata
+gdalinfo source.tif | head
+
+# cut tiff. Args are xoffset yoffset xlength ylength (origin is top-left corner)
+gdal_translate -srcwin 500 500 1000 1000 source.tiff slice.tif
+
+# compare geo information of the original and new tiff
+gdalinfo source.tif | tail
+gdalinfo slice.tif | tail
+``` 
+
 ## gdal_translate
 
 Change image from geotiff to png:
