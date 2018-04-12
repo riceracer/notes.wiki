@@ -14,3 +14,15 @@ if __name__ == '__main__':
     print("{} to {}".format(args.source, args.destination))
 ```
 
+# expiringdict
+
+Simple in memory cache with expiring entries.
+
+* https://pypi.python.org/pypi/expiringdict/1.1.2
+
+```
+from expiringdict import ExpiringDict
+cache = ExpiringDict(max_len=100, max_age_seconds=10)
+cache["key"] = "value"
+cache.get("key")
+```
