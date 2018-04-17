@@ -110,6 +110,17 @@ fi
 
     date -d @1499568328
 
+## Loop through series of dates
+
+```
+DATE=2017-01-01
+ENDDATE=2018-01-01
+while [ "$DATE" != "$ENDDATE" ]; do 
+  echo $DATE
+  DATE=$(date -I -d "$DATE + 1 day")
+done
+```
+
 # Grep
 
 ## Count all instances (multiple per line)
