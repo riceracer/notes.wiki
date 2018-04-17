@@ -18,6 +18,8 @@ Run this to set tool context before other commands:
 There is probably a better transfer tool out there:
 
 ```
+export DOWNLOADBUCKET=foo
+export UPLOADBUCKET=bar
 DATE=2017-01-03
 ENDDATE=2017-01-31
 while [ "$DATE" != "$ENDDATE" ]; do 
@@ -27,6 +29,4 @@ while [ "$DATE" != "$ENDDATE" ]; do
   DATE=$(date -I -d "$DATE + 1 day")
   echo
 done
-```
-
 ```
