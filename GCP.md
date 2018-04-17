@@ -8,4 +8,5 @@ Run this to set tool context before other commands:
 
 ## copy from storage to local host
 
-    gsutil cp gs://BUCKET_NAME/path/to/files/* .
+    export BUCKET=my-bucket-name
+    gsutil cp gs://$BUCKET/path/to/files/* .
