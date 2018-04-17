@@ -23,9 +23,7 @@ ENDDATE=2017-01-31
 while [ "$DATE" != "$ENDDATE" ]; do 
   echo $DATE
   FILENAME=filename.${DATE}*.csv
-  gsutil -m cp gs://$DOWNLOADBUCKET/path/${FILENAME} .
-  gsutil -m cp ${FILENAME} gs://$UPLOADBUCKET/path/
-  rm ${FILENAME}
+  gsutil -m cp gs://$DOWNLOADBUCKET/path/${FILENAME} gs://$UPLOADBUCKET/path/
   DATE=$(date -I -d "$DATE + 1 day")
   echo
 done
